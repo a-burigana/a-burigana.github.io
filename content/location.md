@@ -1,8 +1,8 @@
 ---
 title: "Location"
-date: 2024-11-12
+date: 2026-11-01
 hidemeta: true
-description: "Alessandro Burigana's mailing and office addresses at the Faculty of Engineering of the Free University of Bolzano."
+description: "Alessandro Burigana's mailing and office addresses at the IRISA - University of Rennes."
 
 ---
 
@@ -10,23 +10,24 @@ description: "Alessandro Burigana's mailing and office addresses at the Faculty 
 
 #### Mailing address
 
-Alessandro Burigana  
-Via Bruno Buozzi, 1  
-Faculty of Engineering - Free University of Bolzano  
-39100, Bolzano, Italy
+Alessandro Burigana
+
+263 Avenue Général Leclerc
+
+IRISA - University of Rennes (Campus Beulieu)
+
+35000, Rennes, France
 
 ---
 
 #### Office
 
-Office B1.5.35  
-Faculty of Engineering - Free University of Bolzano
+Office D270
+
+IRISA - University of Rennes (Campus Beulieu)
 
 ---
 
 #### Office location
 
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1442.0158464720696!2d11.330511506463267!3d46.47965868386713!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47829d002b12f9e3%3A0x6e71e9558cc6b965!2sFacolt%C3%A0%20di%20Ingegneria%20Unibz!5e0!3m2!1sit!2sit!4v1731427317940!5m2!1sit!2sit" 
-width="700" height="500" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-
-
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2663.683641137417!2d-1.6423372228041697!3d48.11633817124081!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x480edee5ca1ce375%3A0x88168a292c523056!2sInstitute%20for%20Research%20in%20Computer%20Science%20and%20Random%20Systems%20IRISA!5e0!3m2!1sit!2sfr!4v1796663746345!5m2!1sit!2sfr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>

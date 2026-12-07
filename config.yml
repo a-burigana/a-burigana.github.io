@@ -33,7 +33,7 @@ menu:
         #   weight: 6
 
 params:
-    description: "I am a Research Assistant in Computer Science at the Free University of Bolzano, Italy. My research focuses mostly on Epistemic Planning, Knowledge Representation and Reasoning and Multi-Agent Systems."
+    description: "I am a Postdoctoral Researcher in Computer Science at the IRISA - University of Rennes, France. The goal of my postdoctoral project is to develop techniques based on formal methods to automatically synthesise Attack-(Defence) Trees in scenarios with imperfect information. My research interests also include areas such as Epistemic Planning and Knowledge Representation and Reasoning."
     author: Alessandro Burigana
     # googleAnalyticsID: "G-XXXXX"
     DateFormat: "January 2006"
@@ -59,7 +59,7 @@ params:
     profileMode:
           enabled: true
           title: Alessandro Burigana
-          subtitle: "I am a Research Assistant in Computer Science at the Free University of Bolzano, Italy. My research focuses mostly on Epistemic Planning, Knowledge Representation and Reasoning and Multi-Agent Systems."
+          subtitle: "I am a Postdoctoral Researcher in Computer Science at the IRISA - University of Rennes, France. The goal of my postdoctoral project is to develop techniques based on formal methods to automatically synthesise Attack-(Defence) Trees in scenarios with imperfect information. My research interests also include areas such as Epistemic Planning and Knowledge Representation and Reasoning."
           imageUrl: "me.png"
           imageWidth: 160
           imageHeight: 160
@@ -87,7 +87,7 @@ params:
         # - name: CV
         #   url: cv.pdf
         - name: Email
-          url: mailto:alessandro.burigana@unibz.it
+          url: mailto:alessandro.burigana@irisa.fr
         # - name: Zoom
         #   url: https://www.zoom.us/my/igelfeld
         - name: Location
