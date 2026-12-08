@@ -37,6 +37,14 @@ Navigate to the website directory and run `hugo server` in the terminal. The com
 
 Once your website is ready to be made public, run `hugo` in the terminal from the website directory. When you run the `hugo` command, Hugo processes your content, templates, and other project files and generates a static website. The resulting output is placed in the `public` folder.
 
+To check the production build before pushing, use the same Hugo version as the GitHub Actions workflow (`HUGO_VERSION` in `.github/workflows/hugo.yml`) and run:
+
+```sh
+HUGO_ENVIRONMENT=production hugo --minify --baseURL "https://a-burigana.github.io/"
+```
+
+Check `hugo version` if your local build behaves differently from the workflow.
+
 ### Deployment
 
 With GitHub Desktop, commit the changes and push them to the website repository on GitHub. Then, the [GitHub Action](https://github.com/pmichaillat/hugo-website/actions/workflows/hugo.yml) builds the website and deploys it to [GitHub Pages](https://github.com/pmichaillat/hugo-website/deployments/github-pages).
