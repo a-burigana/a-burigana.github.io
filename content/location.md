@@ -10,20 +10,16 @@ description: "Alessandro Burigana's mailing and office addresses at the IRISA - 
 
 #### Mailing address
 
-Alessandro Burigana
-
-263 Avenue Général Leclerc
-
-IRISA - University of Rennes (Campus Beulieu)
-
+Alessandro Burigana<br>
+263 Avenue Général Leclerc<br>
+IRISA - University of Rennes (Campus Beulieu)<br>
 35000, Rennes, France
 
 ---
 
 #### Office
 
-Office D270
-
+Office D270<br>
 IRISA - University of Rennes (Campus Beulieu)
 
 ---
