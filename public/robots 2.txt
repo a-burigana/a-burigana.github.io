@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://a-burigana.github.io/sitemap.xml
